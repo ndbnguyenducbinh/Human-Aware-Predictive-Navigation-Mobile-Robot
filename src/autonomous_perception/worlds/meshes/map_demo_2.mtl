@@ -1,0 +1,2422 @@
+# Blender 3.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Applepie1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.368591 0.694081 0.000000
+Ks 0.140300 0.140300 0.140300
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Applepie2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Applepie2_diff.png
+map_d Test/Applepie2_diff.png
+
+newmtl Backlights1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.056374 0.056374
+Ks 0.033455 0.033455 0.033455
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Beef1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004769 0.004769 0.004769
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Blade1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.306635 0.254916 0.250840
+Ks 0.107257 0.107257 0.107257
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Bloxiade1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Bloxiade1_diff.png
+map_d Test/Bloxiade1_diff.png
+
+newmtl BloxyCola1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/BloxyCola1_diff.png
+map_d Test/BloxyCola1_diff.png
+
+newmtl Box2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Box2_diff.png
+map_d Test/Box2_diff.png
+
+newmtl BrownStone1Mtl
+Ka 0.500000 0.500000 0.500000   
+Ks 0.500000 0.500000 0.500000   
+Ke 0.100000 0.100000 0.100000 
+Ni 1.450000
+illum 2
+map_Kd Test/BrownStone1_diff.png
+map_Ns Test/BrownStone1_spec.png
+map_d Test/BrownStone1_diff.png
+map_Bump Test/BrownStone1_nmap.png
+
+newmtl BrownStone34Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003900 0.003900 0.003900
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl BrownStone55Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.007001 0.007001 0.007001
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Bush1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.001748 0.001748 0.001748
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_d Test/Grasstuft1_diff.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Ceiling2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Ceiling2_diff.png
+map_d Test/Ceiling2_diff.png
+
+newmtl Cheese1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.517401 0.034230
+Ks 0.204856 0.204856 0.204856
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Cheese2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.442323 0.000000
+Ks 0.190424 0.190424 0.190424
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Cherrypie1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.065754 0.006041 0.003697
+Ks 0.009967 0.009967 0.009967
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Cherrypie2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Cherrypie2_diff.png
+map_d Test/Cherrypie2_diff.png
+
+newmtl Chicken1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.009874 0.009874 0.009874
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Cobblestone1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002752 0.002752 0.002752
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/BrownStone1_diff.png
+map_Ns Test/BrownStone1_spec.png
+map_d Test/BrownStone1_diff.png
+map_Bump Test/BrownStone1_nmap.png
+
+newmtl Cobblestone3Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003771 0.003771 0.003771
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/BrownStone1_diff.png
+map_Ns Test/BrownStone1_spec.png
+map_d Test/BrownStone1_diff.png
+map_Bump Test/BrownStone1_nmap.png
+
+newmtl Cocacola1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Cocacola1_diff.png
+map_d Test/Cocacola1_diff.png
+
+newmtl Concrete11Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.005186 0.005186 0.005186
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Cream1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.358654 0.234895 0.075926
+Ks 0.014002 0.014002 0.014002
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Cream3Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.091518 0.051122 0.032876
+Ks 0.003671 0.003671 0.003671
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Cream4Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.250840 0.044553 0.044553
+Ks 0.007110 0.007110 0.007110
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Dasani1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Dasani1_diff.png
+map_d Test/Dasani1_diff.png
+
+newmtl Display1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.061922 0.061922 0.061922
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Display1_diff.png
+map_Ns Test/Display1_spec.png
+map_d Test/Display1_diff.png
+map_Bump Test/Display1_nmap.png
+
+newmtl Fanta1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Fanta1_diff.png
+map_d Test/Fanta1_diff.png
+
+newmtl Floor1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.219520 0.505432 0.715465
+Ks 0.030126 0.030126 0.030126
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Floor3Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.041796 0.041796 0.041796
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Floor3_diff.png
+map_d Test/Floor3_diff.png
+
+newmtl Garbage1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Garbage1_diff.png
+map_d Test/Garbage1_diff.png
+
+newmtl Glass1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.891262 0.899384 0.899384
+Ks 0.355155 0.355155 0.355155
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.501961
+illum 9
+
+newmtl Glass3Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.157281 0.325037 0.598942
+Ks 0.142754 0.142754 0.142754
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.803922
+illum 9
+
+newmtl Glass7Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.157281 0.325037 0.598942
+Ks 0.142754 0.142754 0.142754
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Grass1Mtl
+Ka 0.2 0.5 0.2
+Ks 0.1 0.1 0.1
+Ke 0.05 0.2 0.05
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Grass2Mtl
+Ka 0.2 0.5 0.2
+Ks 0.1 0.1 0.1
+Ke 0.05 0.2 0.05
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Grass6Mtl
+Ns 0.000000
+Ka 0.2 0.5 0.2
+Kd 0.3 0.8 0.3
+Ks 0.1 0.1 0.1
+Ke 0.05 0.2 0.05
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Grasstuft1Mtl
+Ka 0.2 0.5 0.2
+Ks 0.1 0.1 0.1
+Ke 0.05 0.2 0.05
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Green1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004626 0.004626 0.004626
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Handle3Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Handle3_diff.png
+map_d Test/Handle3_diff.png
+
+newmtl IcoSphere1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002720 0.002720 0.002720
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_d Test/Grasstuft1_diff.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl IcoSphere5Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002263 0.002263 0.002263
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_d Test/Grasstuft1_diff.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Interactive1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.001433 0.141980 0.420508
+Ks 0.011794 0.011794 0.011794
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Interactive4Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.560499 0.016988 0.007751
+Ks 0.012240 0.012240 0.012240
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Kyle1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Kyle1_diff.png
+map_d Test/Kyle1_diff.png
+
+newmtl Leaves1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002296 0.002296 0.002296
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_d Test/Grasstuft1_diff.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Lemon1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.020390 0.020390 0.020390
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Lettuce1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.394083 0.464741 0.133209
+Ks 0.130974 0.130974 0.130974
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Lettuce3Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.204710 0.339223 0.147998
+Ks 0.091353 0.091353 0.091353
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Water4_spec.png
+map_Bump Test/Water4_nmap.png
+
+newmtl Light1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.090196 0.090196 0.090196
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.501961
+illum 9
+
+newmtl Lights1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.598942 0.605484 0.645555
+Ks 0.055620 0.055620 0.055620
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Logo1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Logo1_diff.png
+map_d Test/Logo1_diff.png
+
+newmtl M1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.052296 0.052296 0.052296
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Display1_diff.png
+map_Ns Test/Display1_spec.png
+map_d Test/Display1_diff.png
+map_Bump Test/Display1_nmap.png
+
+newmtl Mayo1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.851252 0.827726 0.827726
+Ks 0.330950 0.330950 0.330950
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Meshesstreetlightcylinder0021Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004727 0.004727 0.004727
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Meshesstreetlightcylinder1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.293834 0.293834 0.293834
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Meshestablemesh1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Meshestablemesh1_diff.png
+map_d Test/Meshestablemesh1_diff.png
+
+newmtl Meshestrollburgertruckcube0061Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.079406 0.079406 0.079406
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Meshestrollburgertruckcube1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.154789 0.154789 0.154789
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Meshestrollburgertruckcylinder1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.050017 0.050017 0.050017
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Meshpart10Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.891262 0.899384 0.899384
+Ks 0.355155 0.355155 0.355155
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Meshpart1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.616660 0.616660 0.616660
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Meshpart2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.673049 0.173439 0.042987
+Ks 0.026742 0.026742 0.026742
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Meshpart9Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.373615 0.368591 0.383775
+Ks 0.148659 0.148659 0.148659
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.752941
+illum 9
+
+newmtl Middle22Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.585973 0.246800 0.078057
+Ks 0.019050 0.019050 0.019050
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Middle2Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.544998 0.544998 0.544998
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Neon1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.708298 0.470440
+Ks 0.065505 0.065505 0.065505
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.850980
+illum 9
+
+newmtl Offbutton1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.315763 0.000000 0.000000
+Ks 0.041689 0.041689 0.041689
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Oil1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.382993 0.382993 0.382993
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Onbutton1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.067725 0.315763 0.067725
+Ks 0.059572 0.059572 0.059572
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Onion1Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.373615 0.368591 0.383775
+Ks 0.148659 0.148659 0.148659
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Water4_spec.png
+map_Bump Test/Water4_nmap.png
+
+newmtl Part102Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.627067 0.627067 0.627067
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part135Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.015083 0.015083 0.015083
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/BrownStone1_diff.png
+map_Ns Test/BrownStone1_spec.png
+map_d Test/BrownStone1_diff.png
+map_Bump Test/BrownStone1_nmap.png
+
+newmtl Part136Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.320516 0.320516 0.320516
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part138Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.252856 0.252856 0.252856
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part141Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.373615 0.368591 0.383775
+Ks 0.148659 0.148659 0.148659
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part142Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.673049 0.173439 0.042987
+Ks 0.117434 0.117434 0.117434
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.501961
+illum 9
+
+newmtl Part1483Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.005355 0.005355 0.005355
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part50_diff.png
+map_Ns Test/Part50_spec.png
+map_d Test/Part50_diff.png
+map_Bump Test/Part50_nmap.png
+
+newmtl Part156Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.687031 0.566810 0.329729
+Ks 0.047611 0.047611 0.047611
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.501961
+illum 9
+
+newmtl Part170Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.007155 0.018913 0.031551
+Ks 0.003766 0.003766 0.003766
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Part170_spec.png
+map_Bump Test/Part170_nmap.png
+
+newmtl Part183Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.026395 0.026395 0.026395
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part1846Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.010647 0.010647 0.010647
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part888_diff.png
+map_Ns Test/Part888_spec.png
+map_d Test/Part888_diff.png
+map_Bump Test/Part888_nmap.png
+
+newmtl Part1853Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.018781 0.018781 0.018781
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/BrownStone1_diff.png
+map_Ns Test/BrownStone1_spec.png
+map_d Test/BrownStone1_diff.png
+map_Bump Test/BrownStone1_nmap.png
+
+newmtl Part1854Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.031373 0.031373 0.031373
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1854_diff.png
+map_d Test/Part1854_diff.png
+
+newmtl Part185Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.101145 0.069727 0.051122
+Ks 0.014509 0.014509 0.014509
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Part170_spec.png
+map_Bump Test/Part170_nmap.png
+
+newmtl Part1998Mtl
+Ns 255.000015
+Ka 1.000000 1.000000 1.000000
+Ks 0.666667 0.666667 0.666667
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1998_diff.png
+map_d Test/Part1998_diff.png
+
+newmtl Part1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.016191 0.016191 0.016191
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part2001Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.027755 0.027755 0.027755
+Ks 0.001742 0.001742 0.001742
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2036Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.729919 0.002263 0.011126
+Ks 0.015546 0.015546 0.015546
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2046Mtl
+Ns 255.000015
+Ka 1.000000 1.000000 1.000000
+Ks 0.666667 0.666667 0.666667
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part2046_diff.png
+map_d Test/Part2046_diff.png
+
+newmtl Part2050Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.464741 0.652370 0.781751
+Ks 0.250700 0.250700 0.250700
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.200000
+illum 9
+
+newmtl Part2051Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002703 0.002703 0.002703
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Part2053Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.001892 0.001892 0.001892
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Grasstuft1_diff.png
+map_Ns Test/Grasstuft1_spec.png
+map_d Test/Grasstuft1_diff.png
+map_Bump Test/Grasstuft1_nmap.png
+
+newmtl Part2067Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part2067_diff.png
+map_d Test/Part2067_diff.png
+
+newmtl Part2069Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.280124 0.339223
+Ks 0.018621 0.018621 0.018621
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2076Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.206449 0.206449 0.206449
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Part2077Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.618686 0.618686 0.618686
+Ks 0.245048 0.245048 0.245048
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2078Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.353741 0.363604 0.420508
+Ks 0.150226 0.150226 0.150226
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2079Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.616660 0.616660 0.616660
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Part20Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004044 0.004044 0.004044
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part2112Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.025533 0.025533 0.025533
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Part2128Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.029440 0.029440 0.029440
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part2129Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.005302 0.005302 0.005302
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part212Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.056562 0.056562 0.056562
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part212_diff.png
+map_Ns Test/Part212_spec.png
+map_d Test/Part212_diff.png
+map_Bump Test/Part212_nmap.png
+
+newmtl Part2164Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004824 0.004824 0.004824
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Part2171Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.464741 0.652370 0.781751
+Ks 0.039715 0.039715 0.039715
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl Part2173Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.464741 0.652370 0.781751
+Ks 0.039715 0.039715 0.039715
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.200000
+illum 9
+
+newmtl Part2184Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.018071 0.018071 0.018071
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part225Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.110659 0.110659 0.110659
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part212_diff.png
+map_Ns Test/Part212_spec.png
+map_d Test/Part212_diff.png
+map_Bump Test/Part212_nmap.png
+
+newmtl Part2370Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.176774 0.242796 0.344026
+Ks 0.022958 0.022958 0.022958
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part239Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000142 0.000142 0.000142
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part2409Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.098689 0.098689
+Ks 0.158085 0.158085 0.158085
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2410Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.030257 0.275833 0.047776
+Ks 0.046719 0.046719 0.046719
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2414Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.103634 0.108711 0.141980
+Ks 0.007411 0.007411 0.007411
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2448Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000107 0.436813 0.843370
+Ks 0.169032 0.169032 0.169032
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2694Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.047776 0.042987 0.046149
+Ks 0.002864 0.002864 0.002864
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2827Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.463505 0.463505 0.463505
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Part2841Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.536236 0.536236 0.536236
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Part2863Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.169688 0.169688 0.169688
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png
+
+newmtl Part2874Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.372552 0.372552 0.372552
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl Part2881Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000107 0.436813 0.843370
+Ks 0.169032 0.169032 0.169032
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.200000
+illum 9
+
+newmtl Part2896Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.176774 0.139022 0.000023
+Ks 0.041697 0.041697 0.041697
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part2897Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.021414 0.021414 0.021414
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Part2917Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.002168 0.002168 0.002168
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part3017Mtl
+Ns 255.000015
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 1
+map_Kd Test/Part3017_diff.png
+map_d Test/Part3017_diff.png
+
+newmtl Part3037Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.991393 0.899384 0.505432
+Ks 0.316362 0.316362 0.316362
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part304Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003212 0.003212 0.003212
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part3128Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.103634 0.108711 0.141980
+Ks 0.046780 0.046780 0.046780
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part3134Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.124741 0.113921 0.121986
+Ks 0.047615 0.047615 0.047615
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part3142Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.002586 0.002586 0.002586
+Ks 0.001024 0.001024 0.001024
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl Part3158Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.715465 0.000000 0.000493
+Ks 0.094525 0.094525 0.094525
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part3159Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part3159_diff.png
+map_d Test/Part3159_diff.png
+
+newmtl Part337Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.012679 0.012679 0.012679
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Part338Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.009226 0.009226 0.009226
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part342Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 1.000000
+Ks 0.020915 0.020915 0.020915
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part42Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.002586 0.002586 0.002586
+Ks 0.000162 0.000162 0.000162
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part434Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.022222 0.022222 0.022222
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Part43Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.002586 0.002586 0.002586
+Ks 0.001024 0.001024 0.001024
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part442Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.008014 0.008014 0.008014
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Part44Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.258513 0.258513 0.258513
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part45Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.004063 0.004063 0.004063
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part488Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.130053 0.130053 0.130053
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part50Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000071 0.000071 0.000071
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part50_diff.png
+map_Ns Test/Part50_spec.png
+map_d Test/Part50_diff.png
+map_Bump Test/Part50_nmap.png
+
+newmtl Part53Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.059018 0.059018 0.059018
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part549Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003489 0.003489 0.003489
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part50_diff.png
+map_Ns Test/Part50_spec.png
+map_d Test/Part50_diff.png
+map_Bump Test/Part50_nmap.png
+
+newmtl Part55Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.411107 0.411107 0.411107
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part583Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003587 0.003587 0.003587
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part605Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.598942 0.605484 0.645555
+Ks 0.038692 0.038692 0.038692
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part606Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.010494 0.010494 0.010494
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Part649Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.018847 0.018847 0.018847
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Part64Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.007155 0.018913 0.031551
+Ks 0.007607 0.007607 0.007607
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part67Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.098058 0.098058 0.098058
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Display1_diff.png
+map_Ns Test/Display1_spec.png
+map_d Test/Display1_diff.png
+map_Bump Test/Display1_nmap.png
+
+newmtl Part68Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 0.612066
+Ks 0.078533 0.078533 0.078533
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part69Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part70Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.078739 0.078739 0.078739
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part72Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.158296 0.158296 0.158296
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part73Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.915750 0.618686 0.025371
+Ks 0.205935 0.205935 0.205935
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part756Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part756_diff.png
+map_d Test/Part756_diff.png
+
+newmtl Part803Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.804559 0.804559 0.843370
+Ks 0.323793 0.323793 0.323793
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part818Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.124741 0.113921 0.121986
+Ks 0.023572 0.023572 0.023572
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Part170_spec.png
+map_Bump Test/Part170_nmap.png
+
+newmtl Part822Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.009887 0.009887 0.009887
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part83Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.015354 0.015354 0.015354
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part84Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.027966 0.027966 0.027966
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part84_diff.png
+map_Ns Test/Part84_spec.png
+map_d Test/Part84_diff.png
+map_Bump Test/Part84_nmap.png
+
+newmtl Part85Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.687031 0.566810 0.329729
+Ks 0.033120 0.033120 0.033120
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part885Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.005665 0.005665 0.005665
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part50_diff.png
+map_Ns Test/Part50_spec.png
+map_d Test/Part50_diff.png
+map_Bump Test/Part50_nmap.png
+
+newmtl Part888Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part888_diff.png
+map_Ns Test/Part888_spec.png
+map_d Test/Part888_diff.png
+map_Bump Test/Part888_nmap.png
+
+newmtl Part893Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000829 0.000829 0.000829
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part92Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.006966 0.006966 0.006966
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Part94Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.372552 0.372552 0.372552
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Part95Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.396078 0.396078 0.396078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part95_diff.png
+map_d Test/Part95_diff.png
+
+newmtl Part98Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.012804 0.012804 0.012804
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Part995Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.010095 0.010095 0.010095
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Plant1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.035226 0.035226 0.035226
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Plant1_diff.png
+map_d Test/Plant1_diff.png
+map_Bump Test/Plant1_nmap.png
+
+newmtl RealisticStone1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/RealisticStone1_diff.png
+map_d Test/RealisticStone1_diff.png
+
+newmtl Shell1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.511398 0.334458 0.108711
+Ks 0.019965 0.019965 0.019965
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Shell7Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.098689 0.098689
+Ks 0.025043 0.025043 0.025043
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel15Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.176774 0.242796 0.344026
+Ks 0.015971 0.015971 0.015971
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel16Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.948965 0.819964 0.325037
+Ks 0.043795 0.043795 0.043795
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel227Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.358654 0.113921 0.031551
+Ks 0.010544 0.010544 0.010544
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel4135Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.006754 0.006754 0.006754
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl SmoothBlockModel4172Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.001724 0.001724 0.001724
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4173Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.250218 0.250218 0.250218
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4178Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000112 0.000112 0.000112
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl SmoothBlockModel4181Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.084839 0.084839 0.084839
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel4183Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.180531 0.180531 0.180531
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4188Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.084743 0.084743 0.084743
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4224Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.412457 0.412457 0.412457
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4256Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.180531 0.180531 0.180531
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl SmoothBlockModel4257Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.315763 0.000000 0.000000
+Ks 0.041689 0.041689 0.041689
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl SmoothBlockModel4279Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.618686 0.618686 0.618686
+Ks 0.038819 0.038819 0.038819
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel4286Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.124741 0.113921 0.121986
+Ks 0.007543 0.007543 0.007543
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothBlockModel51Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.030257 0.019918 0.180144
+Ks 0.004817 0.004817 0.004817
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl SmoothBlockModel530Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.373615 0.368591 0.383775
+Ks 0.023550 0.023550 0.023550
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl SmoothPart1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.141980 0.047776 0.016988
+Ks 0.004324 0.004324 0.004324
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Spawnlocation2Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Spawnlocation2_diff.png
+map_d Test/Spawnlocation2_diff.png
+
+newmtl Strawpart1b1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.001433 0.141980 0.420508
+Ks 0.074452 0.074452 0.074452
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Strawpart1r1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.560499 0.016988 0.007751
+Ks 0.077267 0.077267 0.077267
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Strawpart61Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.789314 0.781751 0.744530
+Ks 0.305719 0.305719 0.305719
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Tomato1Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.560499 0.016988 0.007751
+Ks 0.077267 0.077267 0.077267
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Water4_spec.png
+map_Bump Test/Water4_nmap.png
+
+newmtl Trash1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.008988 0.008988 0.008988
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Trash2Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.006590 0.006590 0.006590
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Trash4Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.007249 0.007249 0.007249
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Trashbinbase1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.016361 0.016361 0.016361
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part1_diff.png
+map_Ns Test/Part1_spec.png
+map_d Test/Part1_diff.png
+map_Bump Test/Part1_nmap.png
+
+newmtl Trashbinmain1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.065063 0.065063 0.065063
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Trashcan1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Trashcan1_diff.png
+map_d Test/Trashcan1_diff.png
+
+newmtl Uni004b1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.027755 0.011126
+Ks 0.137159 0.137159 0.137159
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Union103Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.673049 0.173439 0.042987
+Ks 0.117434 0.117434 0.117434
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Union10Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.598942 0.605484 0.645555
+Ks 0.244246 0.244246 0.244246
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.603922
+illum 9
+
+newmtl Union16Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.054459 0.054459 0.054459
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Display1_diff.png
+map_Ns Test/Display1_spec.png
+map_d Test/Display1_diff.png
+map_Bump Test/Display1_nmap.png
+
+newmtl Union1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.080144 0.080144 0.080144
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Union209Mtl
+Ns 255.000015
+Ka 1.000000 1.000000 1.000000
+Ks 0.666667 0.666667 0.666667
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union209_diff.png
+map_d Test/Union209_diff.png
+
+newmtl Union240Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.084839 0.084839 0.084839
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.400000
+illum 9
+
+newmtl Union263Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.032767 0.032767 0.032767
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Union26Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.003784 0.003784 0.003784
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Union272Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.511398 0.001433
+Ks 0.199733 0.199733 0.199733
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Union27Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000172 0.000172 0.000172
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Union27_diff.png
+map_Ns Test/Union27_spec.png
+map_d Test/Union27_diff.png
+map_Bump Test/Union27_nmap.png
+
+newmtl Union2Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.017469 0.017469 0.017469
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Part20_diff.png
+map_Ns Test/Part20_spec.png
+map_d Test/Part20_diff.png
+map_Bump Test/Part20_nmap.png
+
+newmtl Union56Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.007155 0.018913 0.031551
+Ks 0.001205 0.001205 0.001205
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Union72Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.940601 0.940601 0.940601
+Ks 0.184432 0.184432 0.184432
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Part170_spec.png
+map_Bump Test/Part170_nmap.png
+
+newmtl Union74Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.012804 0.012804 0.012804
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 9
+map_Kd Test/Union1_diff.png
+map_Ns Test/Union1_spec.png
+map_d Test/Union1_diff.png
+map_Bump Test/Union1_nmap.png
+
+newmtl Water1Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000638 0.254916 0.632043
+Ks 0.018564 0.018564 0.018564
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.501961
+illum 9
+
+newmtl Water4Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.579547 0.666117 0.781751
+Ks 0.267672 0.267672 0.267672
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 0.400000
+illum 9
+map_Ns Test/Water4_spec.png
+map_Bump Test/Water4_nmap.png
+
+newmtl Wedge28Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wedge28_diff.png
+map_d Test/Wedge28_diff.png
+
+newmtl Wedge30Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wedge30_diff.png
+map_d Test/Wedge30_diff.png
+
+newmtl Wedge32Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wedge32_diff.png
+map_d Test/Wedge32_diff.png
+
+newmtl Wedge34Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.062745 0.062745 0.062745
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wedge34_diff.png
+map_d Test/Wedge34_diff.png
+
+newmtl Wedge5Mtl
+Ka 1.000000 1.000000 1.000000
+Kd 0.373615 0.368591 0.383775
+Ks 0.073594 0.073594 0.073594
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns Test/Part170_spec.png
+map_Bump Test/Part170_nmap.png
+
+newmtl Wedge6Mtl
+Ns 255.000015
+Ka 1.000000 1.000000 1.000000
+Ks 0.196078 0.196078 0.196078
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wedge6_diff.png
+map_d Test/Wedge6_diff.png
+
+newmtl Wheels1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.000499 0.000499 0.000499
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl White1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.024183 0.024183 0.024183
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Wheels1_diff.png
+map_Ns Test/Wheels1_spec.png
+map_d Test/Wheels1_diff.png
+map_Bump Test/Wheels1_nmap.png
+
+newmtl Window1Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.421461 0.421461 0.421461
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+illum 2
+map_Kd Test/Window1_diff.png
+map_Ns Test/Window1_spec.png
+map_d Test/Window1_diff.png
+map_Bump Test/Window1_nmap.png

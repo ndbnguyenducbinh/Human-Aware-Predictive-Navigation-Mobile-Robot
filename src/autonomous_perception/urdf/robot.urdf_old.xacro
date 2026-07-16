@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot xmlns:xacro="https://www.ros.org/wiki/xacro" xmlns:ignition="http://ignitionrobotics.org/xmlschema/gazebo">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.049041 -0.00010138 0.29729" rpy="0 0 0"/>
+      <mass value="2.0"/>
+      <inertia ixx="4.653" ixy="3.5893E-05" ixz="-0.0085293" iyy="4.350" iyz="-1.5835E-05" izz="5.244"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/base_link.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.75294 0.75294 0.75294 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.05" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.4 0.3 0.1"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+
+  <link name="wheel_left_front">
+    <inertial>
+      <origin xyz="1.1469E-05 -0.000674 -2.7863E-06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.000095" ixy="0" ixz="0" iyy="0.000376" iyz="0" izz="0.000376"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/wheel_left_front.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry>
+        <cylinder radius="0.07" length="0.02"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <ki>1</ki>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+  <joint name="wheelleftfront" type="continuous">
+    <origin xyz="0.17221 0.21604 -0.013535" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="wheel_left_front"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="10" velocity="20"/>
+    <dynamics damping="0.5" friction="0.5"/>
+  </joint>
+
+  <link name="wheel_left_behind">
+    <inertial>
+      <origin xyz="1.1469E-05 -0.000674 -2.7863E-06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.000095" ixy="0" ixz="0" iyy="0.000376" iyz="0" izz="0.000376"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/wheel_left_behind.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry>
+        <cylinder radius="0.07" length="0.02"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+  <joint name="wheelleftbehind" type="continuous">
+    <origin xyz="-0.17288 0.21654 -0.013535" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="wheel_left_behind"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="10" velocity="20"/>
+    <dynamics damping="0.5" friction="0.5"/>
+  </joint>
+
+  <link name="wheel_right_front">
+    <inertial>
+      <origin xyz="-1.1469E-05 0.000674 -2.7863E-06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.000095" ixy="0" ixz="0" iyy="0.000376" iyz="0" izz="0.000376"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/wheel_right_front.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry>
+        <cylinder radius="0.07" length="0.02"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+  <joint name="wheelrightfront" type="continuous">
+    <origin xyz="0.17221 -0.21596 -0.013535" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="wheel_right_front"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="10" velocity="20"/>
+    <dynamics damping="0.5" friction="0.5"/>
+  </joint>
+
+  <link name="wheel_right_behind">
+    <inertial>
+      <origin xyz="-1.1469E-05 0.000674 -2.7863E-06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.000095" ixy="0" ixz="0" iyy="0.000376" iyz="0" izz="0.000376"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/wheel_right_behind.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+      <geometry>
+        <cylinder radius="0.07" length="0.02"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+  <joint name="wheelrightbehind" type="continuous">
+    <origin xyz="-0.17288 -0.21596 -0.013535" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="wheel_right_behind"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="10" velocity="20"/>
+    <dynamics damping="0.5" friction="0.5"/>
+  </joint>
+
+
+Link cho camera (visual)
+<link name="rgb_cam_camera_link">
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find test8)/meshes/depth_camera_module.STL"/>
+    </geometry>
+  </visual>
+</link>
+
+<!-- Joint gắn camera vào base_link -->
+<joint name="rgb_cam_camera_link_joint" type="fixed">
+  <origin xyz="0.16103 3.7984E-05 0.36835" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="rgb_cam_camera_link"/>
+  <axis xyz="0 0 0"/>
+</joint>
+
+<!-- Link frame cho camera (visual) -->
+<link name="rgb_cam_camera_link_frame"></link>
+
+<!-- Joint gắn frame vào camera link -->
+<joint name="rgb_cam_camera_frame_joint" type="fixed">
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+  <parent link="rgb_cam_camera_link"/>
+  <child link="rgb_cam_camera_link_frame"/>
+  <axis xyz="0 0 0"/>
+</joint>
+
+<!-- Link mới cho sensor RGB camera -->
+<link name="rgb_camera_sensor_frame"></link>
+
+<!-- Joint gắn link sensor RGB vào rgb_cam_camera_link_frame -->
+<joint name="rgb_camera_sensor_frame_joint" type="fixed">
+  <origin xyz="0.05 0 0" rpy="0 0 0"/>
+  <parent link="rgb_cam_camera_link_frame"/>
+  <child link="rgb_camera_sensor_frame"/>
+  <axis xyz="0 0 0"/>
+</joint>
+
+<!-- Link mới cho sensor depth camera -->
+<link name="depth_camera_sensor_frame"></link>
+
+<!-- Joint gắn link sensor depth vào rgb_cam_camera_link_frame -->
+<joint name="depth_camera_sensor_frame_joint" type="fixed">
+  <origin xyz="0.05 0 0" rpy="0 0 0"/>
+  <parent link="rgb_cam_camera_link_frame"/>
+  <child link="depth_camera_sensor_frame"/>
+  <axis xyz="0 0 0"/>
+</joint>
+
+<!-- Ignition RGB Camera -->
+<gazebo reference="rgb_camera_sensor_frame">
+  <sensor type="camera" name="rgb_camera">
+    <pose>0 0 0 0 0 0</pose>
+    <always_on>true</always_on>
+    <visualize>true</visualize>
+    <update_rate>30.0</update_rate>
+    <camera>
+      <horizontal_fov>1.047</horizontal_fov>
+      <image>
+        <width>640</width>
+        <height>480</height>
+        <format>R8G8B8</format>
+      </image>
+      <clip>
+        <near>0.1</near>
+        <far>20.0</far>
+      </clip>
+      <noise>
+        <type>gaussian</type>
+        <mean>0.0</mean>
+        <stddev>0.007</stddev>
+      </noise>
+    </camera>
+    <topic>/camera/image</topic>
+    <ignition:frame_id>rgb_camera_sensor_frame</ignition:frame_id>
+  </sensor>
+</gazebo>
+
+<!-- Ignition Depth Camera -->
+<gazebo reference="depth_camera_sensor_frame">
+  <sensor type="depth_camera" name="depth_camera">
+    <pose>0 0 0 0 0 0</pose>
+    <always_on>true</always_on>
+    <visualize>true</visualize>
+    <update_rate>30.0</update_rate>
+    <camera>
+      <horizontal_fov>1.047</horizontal_fov>
+      <image>
+        <width>640</width>
+        <height>480</height>
+        <format>R8G8B8</format>
+      </image>
+      <clip>
+        <near>0.1</near>
+        <far>8.0</far>
+      </clip>
+      <depth_camera>
+        <output>points</output>
+      </depth_camera>
+      <noise>
+        <type>gaussian</type>
+        <mean>0.0</mean>
+        <stddev>0.007</stddev>
+      </noise>
+    </camera>
+    <topic>/camera/depth</topic>
+    <topic>/camera/depth/points</topic>
+    <ignition:frame_id>depth_camera_sensor_frame</ignition:frame_id>
+  </sensor>
+</gazebo>
+
+  <link name="lidar_module">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0"/>
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/lidar_module.STL"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find test8)/meshes/lidar_module.STL"/>
+      </geometry>
+      <surface>
+        <friction>
+          <ode>
+            <mu>0.6</mu>
+            <mu2>0.6</mu2>
+          </ode>
+        </friction>
+        <contact>
+          <ode>
+            <kp>1e8</kp>
+            <kd>1e2</kd>
+          </ode>
+        </contact>
+      </surface>
+    </collision>
+  </link>
+  
+  <joint name="lidarmodule" type="fixed">
+    <origin xyz="0.15903 3.8074E-05 0.53495" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="lidar_module"/>
+    <axis xyz="0 0 0"/>
+  </joint>
+
+  <plugin filename="ignition-gazebo-sensors-system" name="ignition::gazebo::systems::Sensors">
+    <render_engine>ogre2</render_engine>
+  </plugin>
+
+  <gazebo reference="lidar_module">
+    <sensor name="lidar" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <topic>scan_lidar</topic>
+      <update_rate>5</update_rate>
+      <gz_frame_id>lidar_module</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>360</samples>
+            <resolution>1.00000</resolution>
+            <min_angle>0.000000</min_angle>
+            <max_angle>6.280000</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.120000</min>
+          <max>16.0</max>
+          <resolution>0.02</resolution>
+        </range>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.01</stddev>
+        </noise>
+      </lidar>
+    </sensor>
+  </gazebo>
+</robot>

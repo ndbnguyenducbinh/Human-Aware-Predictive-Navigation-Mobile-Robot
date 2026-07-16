@@ -1,0 +1,15 @@
+{
+    "model" : {
+        "model_file": "ENET_20191227.h5",
+        "backend":			"ENET",
+        "nclasses":         4,
+        "im_width":                     320,
+        "im_height":                    240
+    },
+    "segmentation_thresh": {
+        "OTHER": 1,
+        "ROAD": 0.5,
+        "CAR": 0.5,
+        "PEDESTRIAN": 0.5
+    }
+}

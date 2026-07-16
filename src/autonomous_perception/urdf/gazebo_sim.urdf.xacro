@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="test8" xmlns:xacro="https://www.ros.org/wiki/xacro">
+  <xacro:include filename="robot.urdf.xacro"/>
+  <xacro:include filename="control_sim.urdf.xacro"/>
+</robot>
